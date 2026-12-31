@@ -1,6 +1,6 @@
 ---
 triple:          'x86_64-apple-darwin'
-binary-path:     '/Users/vi/Library/Developer/Xcode/DerivedData/ottu-checkout-sdk-fyujbzbaltgiytdetngxvxqveehy/Build/Intermediates.noindex/ArchiveIntermediates/ottu_checkout_sdk/InstallationBuildProductsLocation/Library/Frameworks/ottu_checkout_sdk.framework/ottu_checkout_sdk'
+binary-path:     '/Users/mac/Library/Developer/Xcode/DerivedData/ottu-checkout-sdk-adwholpejzrdfjhjndrckseeffzh/Build/Intermediates.noindex/ArchiveIntermediates/ottu_checkout_sdk/InstallationBuildProductsLocation/Library/Frameworks/ottu_checkout_sdk.framework/ottu_checkout_sdk'
 relocations:
   - { offset: 0x5C510, size: 0x8, addend: 0x0, symName: _ottu_checkout_sdkVersionString, symObjAddr: 0x0, symBinAddr: 0x20A2B0, symSize: 0x0 }
   - { offset: 0x5C547, size: 0x8, addend: 0x0, symName: _ottu_checkout_sdkVersionNumber, symObjAddr: 0x40, symBinAddr: 0x20A2F0, symSize: 0x0 }
